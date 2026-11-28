@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Receipts — Black Friday deals with proof</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header>
+  <a class="logo" href="#/">RECEIPTS</a>
+  <p class="tagline">Black Friday deals — every price checked, every verdict backed by price history.</p>
+  <p class="checked-line">74 deals · prices read 28 Nov 2026 · sources named on every card</p>
+</header>
+
+<div class="controls" id="controls">
+  <input type="search" id="q" placeholder="Search products, categories, stores…" aria-label="Search deals">
+  <select id="store" aria-label="Filter by store"></select>
+  <select id="min" aria-label="Minimum discount">
+    <option value="0">Any discount</option>
+    <option value="25">25%+ off</option>
+    <option value="40">40%+ off</option>
+    <option value="50">50%+ off</option>
+  </select>
+  <select id="sort" aria-label="Sort deals">
+    <option value="best">Best deals first</option>
+    <option value="discount">Biggest discount</option>
+    <option value="price-asc">Price: low to high</option>
+    <option value="price-desc">Price: high to low</option>
+    <option value="name">Name A–Z</option>
+  </select>
+  <div class="chips" id="cats" aria-label="Filter by category"></div>
+  <div class="chips" id="verdicts" aria-label="Filter by verdict"></div>
+</div>
+
+<main>
+  <div id="grid-wrap">
+    <p id="count"></p>
+    <div id="grid"></div>
+  </div>
+  <div id="detail" hidden></div>
+</main>
+
+<footer>
+  <p><strong>How to read a card.</strong> The big price is the sale price read on 28 Nov 2026. The crossed-out figure is the store's “was” price, or the product's 90-day average where labelled. The stamp is the verdict: <strong>NEW LOW</strong> = below the lowest price trackers have recorded; <strong>STRONG PRICE</strong> = well below its usual street price; <strong>ROUTINE SALE</strong> = a real discount, but one this product sees often. An “Inflated was” flag means the store's crossed-out price sits far above the tracked street average.</p>
+  <p>Sources: The Shortcut, The Bargain Boy (90-day averages), DealNews, Consumer Queen, pricehistory.app, Keepa via MacRumors, Nordstrom listings. Prices can change or sell out — the store page is the final word.</p>
+</footer>
+</body>
+</html>
